@@ -1,0 +1,17 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(15, 40px);
+  grid-template-rows: repeat(15, 40px);
+  gap: 1px;
+  background: #111; /* to show black lines between */
+}
+
+.white {
+  background: white;
+  }
+.yellow {
+  background: #f7ff00;
+}
+.black {
+  background: black;
+}
